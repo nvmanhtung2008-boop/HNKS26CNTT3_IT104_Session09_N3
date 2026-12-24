@@ -1,0 +1,2 @@
+- Ở màn hình 390 px: bề rộng ô nhập là ~225.73 px.
+- Ở màn hình 1280 px: bề rộng ô nhập là ~1115.73 px.
